@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-12-16 11:57:26 ET",
+    "timestamp": "2026-12-16 11:57:57 ET",
     "market_open": true,
     "watchlist": [
       "AMD",
@@ -28,17 +28,17 @@
   "symbols": {
     "AMD": {
       "price": {
-        "last": 438.19,
+        "last": 438.42,
         "bid": 422.01,
-        "ask": 438.85,
-        "spread": 16.84,
-        "chg_pct": 5.39,
+        "ask": 439.36,
+        "spread": 17.35,
+        "chg_pct": 5.44,
         "prior_close": 415.79,
         "src": "Alpaca",
-        "data_ts": 1797440242.1,
+        "data_ts": 1797440275.3,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.4,
-        "volume": 12040442,
+        "bar_age_min": 1.9,
+        "volume": 12057493,
         "session_high": 445.66,
         "session_low": 429.91,
         "session_mid": 437.79
@@ -48,8 +48,8 @@
         "upper": 444.84,
         "lower": 431.96,
         "slope": 0.0027,
-        "vs_vwap": -0.21,
-        "above_vwap": false
+        "vs_vwap": 0.02,
+        "above_vwap": true
       },
       "indicators": {
         "rsi": 59.5,
@@ -173,10 +173,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 55.69,
+        "max_pain_dist": 55.92,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 81.81,
-        "put_wall_dist": 38.19,
+        "call_wall_dist": 81.58,
+        "put_wall_dist": 38.42,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 0.76,
         "bias": "NEUTRAL",
@@ -187,7 +187,7 @@
           "call_wall": 520.0,
           "put_wall": 400.0,
           "gamma_flip": 415.0,
-          "current": 438.19,
+          "current": 438.42,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -239,15 +239,15 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 200.0,
-          "ask_size": 240.0,
-          "ratio": 0.83,
+          "bid_size": 120.0,
+          "ask_size": 80.0,
+          "ratio": 1.5,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
         },
         "spread": {
-          "value": 0.2,
+          "value": 0.25,
           "state": "NORMAL"
         },
         "levels": {
@@ -255,13 +255,13 @@
             "level": 440.0,
             "type": "PUT_WALL",
             "oi": 3213.0,
-            "dist": 1.81
+            "dist": 1.58
           },
           "next": {
             "level": 435.0,
             "type": "CALL_WALL",
             "oi": 4785.0,
-            "dist": -3.19
+            "dist": -3.42
           },
           "at_wall": false,
           "signal": null
@@ -281,10 +281,10 @@
       "algo": {
         "score": 3,
         "required_score": 5,
-        "long_signals": 1,
+        "long_signals": 2,
         "short_signals": 3,
         "checks": {
-          "vwap": "NEUTRAL",
+          "vwap": "BUY_BIAS_RETEST",
           "rsi": "NEUTRAL_60",
           "macd": "BEARISH",
           "obv": "BEARISH_DIV",
@@ -298,7 +298,7 @@
         "direction": "SHORT",
         "setup": null,
         "narrative": null,
-        "pattern": "SHORT|POST_RALLY_CHOP|misc",
+        "pattern": "SHORT|POST_RALLY_CHOP|vwap:BUY_BIAS_RETEST",
         "pattern_adj": 0,
         "regime_adj": 1,
         "eod_adj": 0,
@@ -307,18 +307,20 @@
           "state": "FAR",
           "score": 3,
           "required": 5,
-          "missing": 3,
+          "missing": 4,
           "for": [
             "MACD BEARISH (hist -0.0330)",
             "OBV bearish divergence",
             "Bars: 1 consecutive up bars | vol EXPANDING (6.0x) | momentum -3/9"
           ],
           "against": [
+            "price $438.42 holding rising VWAP $438.40",
             "SOXX +3.8% QQQ +0.7% rising"
           ],
           "need": [
             "2 more short votes (3/5) -- e.g. upper band $441.09+, price below VWAP $437.52, SOXX < -0.3% and QQQ < -0.2%",
-            "cooldown after a recent alert"
+            "cooldown after a recent alert",
+            "entry: short at 30-bar high $440.14-$440.75 / upper band $440.36+ / VWAP retest $436.59-$438.40 (now $438.42)"
           ]
         },
         "signals_blocked": false,
@@ -363,21 +365,21 @@
         }
       ],
       "watch_only": false,
-      "updated_at": "2026-12-16 11:57:25 ET"
+      "updated_at": "2026-12-16 11:57:56 ET"
     },
     "TSLA": {
       "price": {
-        "last": 363.45,
+        "last": 363.39,
         "bid": 362.39,
         "ask": 364.45,
         "spread": 2.06,
-        "chg_pct": -0.75,
+        "chg_pct": -0.76,
         "prior_close": 366.18,
         "src": "Alpaca",
-        "data_ts": 1797440244.2,
+        "data_ts": 1797440275.2,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.4,
-        "volume": 11037804,
+        "bar_age_min": 1.9,
+        "volume": 11052105,
         "session_high": 371.44,
         "session_low": 359.06,
         "session_mid": 365.25
@@ -387,7 +389,7 @@
         "upper": 367.98,
         "lower": 360.38,
         "slope": -0.0017,
-        "vs_vwap": -0.73,
+        "vs_vwap": -0.79,
         "above_vwap": false
       },
       "indicators": {
@@ -512,10 +514,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 10.95,
+        "max_pain_dist": 10.89,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 36.55,
-        "put_wall_dist": 63.45,
+        "call_wall_dist": 36.61,
+        "put_wall_dist": 63.39,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 0.92,
         "bias": "NEUTRAL",
@@ -526,7 +528,7 @@
           "call_wall": 400.0,
           "put_wall": 300.0,
           "gamma_flip": 352.5,
-          "current": 363.45,
+          "current": 363.39,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -578,15 +580,15 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 160.0,
+          "bid_size": 120.0,
           "ask_size": 160.0,
-          "ratio": 1.0,
+          "ratio": 0.75,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
         },
         "spread": {
-          "value": 0.07,
+          "value": 0.2,
           "state": "NORMAL"
         },
         "levels": {
@@ -594,13 +596,13 @@
             "level": 365.0,
             "type": "CALL_WALL",
             "oi": 8250.0,
-            "dist": 1.55
+            "dist": 1.61
           },
           "next": {
             "level": 365.0,
             "type": "PUT_WALL",
             "oi": 6216.0,
-            "dist": 1.55
+            "dist": 1.61
           },
           "at_wall": false,
           "signal": null
@@ -643,7 +645,7 @@
           "required": 4,
           "missing": 2,
           "for": [
-            "price $363.45 below VWAP $364.18",
+            "price $363.39 below VWAP $364.18",
             "OBV bearish divergence",
             "Bars: 1 consecutive up bars | vol FADING (0.5x) | momentum -1/9"
           ],
@@ -718,21 +720,21 @@
         }
       ],
       "watch_only": false,
-      "updated_at": "2026-12-16 11:57:26 ET"
+      "updated_at": "2026-12-16 11:57:56 ET"
     },
     "AVGO": {
       "price": {
-        "last": 356.64,
-        "bid": 356.45,
+        "last": 356.76,
+        "bid": 356.64,
         "ask": 357.01,
-        "spread": 0.56,
-        "chg_pct": 1.91,
+        "spread": 0.37,
+        "chg_pct": 1.95,
         "prior_close": 349.95,
         "src": "Alpaca",
-        "data_ts": 1797440241.7,
+        "data_ts": 1797440268.7,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.4,
-        "volume": 11557734,
+        "bar_age_min": 1.9,
+        "volume": 11567146,
         "session_high": 365.24,
         "session_low": 352.11,
         "session_mid": 358.68
@@ -742,7 +744,7 @@
         "upper": 365.53,
         "lower": 352.87,
         "slope": -0.0041,
-        "vs_vwap": -2.56,
+        "vs_vwap": -2.44,
         "above_vwap": false
       },
       "indicators": {
@@ -867,10 +869,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 26.64,
+        "max_pain_dist": 26.76,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 3.36,
-        "put_wall_dist": 6.64,
+        "call_wall_dist": 3.24,
+        "put_wall_dist": 6.76,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 0.99,
         "bias": "SHORT",
@@ -881,7 +883,7 @@
           "call_wall": 360.0,
           "put_wall": 350.0,
           "gamma_flip": 312.5,
-          "current": 356.64,
+          "current": 356.76,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -936,14 +938,14 @@
       "scalp": {
         "imbalance": {
           "bid_size": 40.0,
-          "ask_size": 2920.0,
-          "ratio": 0.01,
-          "state": "ASK_HEAVY",
-          "persist_samples": 3,
-          "signal": "ASK_HEAVY x3 samples"
+          "ask_size": 40.0,
+          "ratio": 1.0,
+          "state": "BALANCED",
+          "persist_samples": 0,
+          "signal": null
         },
         "spread": {
-          "value": 0.11,
+          "value": 0.18,
           "state": "NORMAL"
         },
         "levels": {
@@ -951,13 +953,13 @@
             "level": 360.0,
             "type": "CALL_WALL",
             "oi": 23419.0,
-            "dist": 3.36
+            "dist": 3.24
           },
           "next": {
             "level": 360.0,
             "type": "PUT_WALL",
             "oi": 6407.0,
-            "dist": 3.36
+            "dist": 3.24
           },
           "at_wall": false,
           "signal": null
@@ -1055,21 +1057,21 @@
         }
       ],
       "watch_only": true,
-      "updated_at": "2026-12-16 11:57:26 ET"
+      "updated_at": "2026-12-16 11:57:56 ET"
     },
     "CBRS": {
       "price": {
         "last": 121.19,
-        "bid": 111,
+        "bid": 115,
         "ask": 125,
-        "spread": 14,
+        "spread": 10,
         "chg_pct": 11.21,
         "prior_close": 108.97,
         "src": "Alpaca",
         "data_ts": 1797440244.0,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.4,
-        "volume": 6459384,
+        "bar_age_min": 1.9,
+        "volume": 6469557,
         "session_high": 123.06,
         "session_low": 117.97,
         "session_mid": 120.52
@@ -1270,14 +1272,14 @@
       "scalp": {
         "imbalance": {
           "bid_size": 300.0,
-          "ask_size": 300.0,
-          "ratio": 1.0,
+          "ask_size": 500.0,
+          "ratio": 0.6,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
         },
         "spread": {
-          "value": 0.09,
+          "value": 0.12,
           "state": "NORMAL"
         },
         "levels": {
@@ -1363,21 +1365,21 @@
       },
       "news": [],
       "watch_only": true,
-      "updated_at": "2026-12-16 11:57:26 ET"
+      "updated_at": "2026-12-16 11:57:56 ET"
     },
     "RGTI": {
       "price": {
-        "last": 10.29,
-        "bid": 10.29,
-        "ask": 10.3,
+        "last": 10.31,
+        "bid": 10.31,
+        "ask": 10.32,
         "spread": 0.01,
-        "chg_pct": -3.74,
+        "chg_pct": -3.55,
         "prior_close": 10.69,
         "src": "Alpaca",
-        "data_ts": 1797440242.7,
+        "data_ts": 1797440271.0,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.4,
-        "volume": 7335047,
+        "bar_age_min": 2.0,
+        "volume": 7355989,
         "session_high": 10.99,
         "session_low": 10.1,
         "session_mid": 10.54
@@ -1387,7 +1389,7 @@
         "upper": 10.81,
         "lower": 10.03,
         "slope": -0.0006,
-        "vs_vwap": -0.13,
+        "vs_vwap": -0.11,
         "above_vwap": false
       },
       "indicators": {
@@ -1512,10 +1514,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": -1.71,
+        "max_pain_dist": -1.69,
         "max_pain_direction": "BELOW",
-        "call_wall_dist": 1.71,
-        "put_wall_dist": 0.29,
+        "call_wall_dist": 1.69,
+        "put_wall_dist": 0.31,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 0.83,
         "bias": "NEUTRAL",
@@ -1526,7 +1528,7 @@
           "call_wall": 12.0,
           "put_wall": 10.0,
           "gamma_flip": 9.5,
-          "current": 10.29,
+          "current": 10.31,
           "position": "BELOW_MAX_PAIN"
         },
         "notes": [
@@ -1575,9 +1577,9 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 8000.0,
-          "ask_size": 6500.0,
-          "ratio": 1.23,
+          "bid_size": 4400.0,
+          "ask_size": 4300.0,
+          "ratio": 1.02,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
@@ -1591,13 +1593,13 @@
             "level": 10.0,
             "type": "PUT_WALL",
             "oi": 8114.0,
-            "dist": -0.29
+            "dist": -0.31
           },
           "next": {
             "level": 9.0,
             "type": "PUT_WALL",
             "oi": 3375.0,
-            "dist": -1.29
+            "dist": -1.31
           },
           "at_wall": false,
           "signal": null
@@ -1669,7 +1671,7 @@
       },
       "news": [],
       "watch_only": true,
-      "updated_at": "2026-12-16 11:57:26 ET"
+      "updated_at": "2026-12-16 11:57:57 ET"
     }
   },
   "futures": {
@@ -1679,24 +1681,24 @@
   },
   "sector": {
     "SOXX": {
-      "price": 133.25,
-      "chg_pct": 3.78
+      "price": 133.28,
+      "chg_pct": 3.8
     },
     "SMH": {
-      "price": 422.24,
+      "price": 422.23,
       "chg_pct": 3.09
     },
     "QQQ": {
-      "price": 630.93,
-      "chg_pct": 0.7
+      "price": 631.0,
+      "chg_pct": 0.71
     },
     "SPY": {
-      "price": 690.39,
-      "chg_pct": 0.26
+      "price": 690.45,
+      "chg_pct": 0.27
     },
     "VIX": {
-      "price": 24.95,
-      "chg_pct": -1.77
+      "price": 24.92,
+      "chg_pct": -1.89
     }
   },
   "macro": {
