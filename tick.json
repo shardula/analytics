@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-12-23 12:02:37 ET",
+    "timestamp": "2026-12-23 12:03:06 ET",
     "market_open": true,
     "watchlist": [
       "AMD",
@@ -15,11 +15,11 @@
       "RGTI"
     ],
     "bars_count": {
-      "AMD": 141,
-      "TSLA": 151,
-      "AVGO": 154,
-      "CBRS": 125,
-      "RGTI": 135
+      "AMD": 142,
+      "TSLA": 152,
+      "AVGO": 155,
+      "CBRS": 126,
+      "RGTI": 136
     },
     "signals_gated": false,
     "min_score_req": 4,
@@ -29,59 +29,51 @@
     "AMD": {
       "price": {
         "last": 474.55,
-        "bid": 474.06,
-        "ask": 475.11,
-        "spread": 1.05,
+        "bid": 474.34,
+        "ask": 474.96,
+        "spread": 0.62,
         "chg_pct": -0.23,
         "prior_close": 475.64,
         "src": "Alpaca",
         "data_ts": 1798045348.8,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.6,
-        "volume": 6152258,
+        "bar_age_min": 1.1,
+        "volume": 6157575,
         "session_high": 480,
         "session_low": 467.54,
         "session_mid": 473.77
       },
       "vwap": {
         "vwap": 475.4,
-        "upper": 478.78,
-        "lower": 472.02,
-        "slope": -0.0015,
+        "upper": 478.77,
+        "lower": 472.03,
+        "slope": -0.0011,
         "vs_vwap": -0.85,
         "above_vwap": false
       },
       "indicators": {
-        "rsi": 46.5,
-        "macd_hist": -0.03,
-        "macd_sig": -0.3002,
+        "rsi": 46.0,
+        "macd_hist": -0.002,
+        "macd_sig": -0.3007,
         "macd_dir": "BEARISH",
-        "bb_upper": 475.84,
-        "bb_lower": 473.79,
-        "bb_pct_b": 0.39,
+        "bb_upper": 475.72,
+        "bb_lower": 473.8,
+        "bb_pct_b": 0.391,
         "bb_state": "SQUEEZE",
-        "atr": 0.3714,
+        "atr": 0.3475,
         "rvol": 0.37
       },
       "obv": {
         "obv_millions": 0.0,
-        "delta_1min": 0.0,
+        "delta_1min": -0.0,
         "delta_5min": 0.0,
         "divergence": "CONFIRMED",
         "trend": "\u2192"
       },
       "candles": {
-        "single": "\ud83d\udfe2_CANDLE",
+        "single": "DOJI",
         "multi": "ALTERNATING",
         "last3": [
-          {
-            "t": "11:54",
-            "color": "\ud83d\udfe2",
-            "o": 473.81,
-            "h": 474.05,
-            "l": 473.81,
-            "c": 474.05
-          },
           {
             "t": "12:00",
             "color": "\ud83d\udfe2",
@@ -97,6 +89,14 @@
             "h": 474.67,
             "l": 474.47,
             "c": 474.59
+          },
+          {
+            "t": "12:02",
+            "color": "\ud83d\udfe2",
+            "o": 474.55,
+            "h": 474.55,
+            "l": 474.55,
+            "c": 474.55
           }
         ]
       },
@@ -199,14 +199,14 @@
         "summary": "Near max pain $470.0 (within $5) -> pinning likely | Call Wall $500.0 ($25 above) | Put Wall $450.0 ($25 below) | Below gamma flip $475.0 -> short gamma, moves amplified"
       },
       "bar_ctx": {
-        "bias": "MILD_BULL",
-        "streak": 3,
-        "momentum": 1,
-        "vol_state": "FADING",
-        "vol_ratio": 0.51,
-        "bar_score_long": 1,
-        "bar_score_short": 0,
-        "summary": "3 consecutive up bars | vol FADING (0.5x) | momentum +1/9",
+        "bias": "MILD_BEAR",
+        "streak": 1,
+        "momentum": -1,
+        "vol_state": "STEADY",
+        "vol_ratio": 0.86,
+        "bar_score_long": 0,
+        "bar_score_short": 1,
+        "summary": "1 consecutive down bars | vol STEADY (0.9x) | momentum -1/9",
         "bars_analyzed": 10
       },
       "news_ctx": {
@@ -244,11 +244,11 @@
           "ask_size": 40.0,
           "ratio": 4.0,
           "state": "BID_HEAVY",
-          "persist_samples": 1,
-          "signal": null
+          "persist_samples": 2,
+          "signal": "BID_HEAVY x2 samples"
         },
         "spread": {
-          "value": 0.25,
+          "value": 0.33,
           "state": "NORMAL"
         },
         "levels": {
@@ -276,10 +276,10 @@
         "momentum_burst": null
       },
       "algo": {
-        "score": 2,
+        "score": 3,
         "required_score": 4,
-        "long_signals": 1,
-        "short_signals": 2,
+        "long_signals": 0,
+        "short_signals": 3,
         "checks": {
           "vwap": "SELL_BIAS_RETEST",
           "rsi": "NEUTRAL_46",
@@ -289,7 +289,7 @@
           "nq": "NQ_UNAVAILABLE",
           "sector": "MIXED_SECTOR",
           "bb": "BB_MID_0.39",
-          "bar_ctx": "BARS_MILD_BULL",
+          "bar_ctx": "BARS_MILD_BEAR",
           "sentiment": "SENTIMENT_INFO(news +1, MILD_BEAR)"
         },
         "direction": "SHORT",
@@ -302,22 +302,21 @@
         "watch": {
           "dir": "SHORT",
           "state": "FAR",
-          "score": 2,
+          "score": 3,
           "required": 4,
-          "missing": 6,
+          "missing": 5,
           "for": [
             "price $474.55 retesting falling VWAP $475.40",
-            "MACD BEARISH (hist -0.0300)"
+            "MACD BEARISH (hist -0.0020)",
+            "Bars: 1 consecutive down bars | vol STEADY (0.9x) | momentum -1/9"
           ],
-          "against": [
-            "Bars: 3 consecutive up bars | vol FADING (0.5x) | momentum +1/9"
-          ],
+          "against": [],
           "need": [
-            "2 more short votes (2/4) -- e.g. upper band $475.74+, OBV 5-min turning down, bars turning bearish",
+            "1 more short vote (3/4) -- e.g. upper band $475.62+, OBV 5-min turning down, SOXX < -0.3% and QQQ < -0.2%",
             "time window: midday 10:45-1PM needs RVOL 1.1+ (now 0.37)",
-            "1-min ATR $0.37 (needs $0.50)",
+            "1-min ATR $0.35 (needs $0.50)",
             "RVOL 0.37 (needs 0.70)",
-            "entry: short at 30-bar high $475.88-$476.07 / upper band $475.53+ / VWAP retest $474.84-$475.40 (now $474.55)"
+            "entry: short at 30-bar high $475.90-$476.07 / upper band $475.43+ / VWAP retest $474.88-$475.40 (now $474.55)"
           ]
         },
         "signals_blocked": true,
@@ -377,64 +376,56 @@
         }
       ],
       "watch_only": false,
-      "updated_at": "2026-12-23 12:02:36 ET"
+      "updated_at": "2026-12-23 12:03:05 ET"
     },
     "TSLA": {
       "price": {
-        "last": 391.24,
+        "last": 391.27,
         "bid": 385,
         "ask": 399,
         "spread": 14,
         "chg_pct": -0.23,
         "prior_close": 392.16,
         "src": "Alpaca",
-        "data_ts": 1798045344.5,
+        "data_ts": 1798045381.2,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.6,
-        "volume": 10672160,
+        "bar_age_min": 1.1,
+        "volume": 10685470,
         "session_high": 393.08,
         "session_low": 385.19,
         "session_mid": 389.13
       },
       "vwap": {
-        "vwap": 388.47,
-        "upper": 392.65,
-        "lower": 384.29,
-        "slope": 0.0068,
-        "vs_vwap": 2.77,
+        "vwap": 388.48,
+        "upper": 392.66,
+        "lower": 384.3,
+        "slope": 0.0066,
+        "vs_vwap": 2.79,
         "above_vwap": true
       },
       "indicators": {
-        "rsi": 49.5,
-        "macd_hist": -0.0535,
-        "macd_sig": -0.1691,
+        "rsi": 47.0,
+        "macd_hist": -0.0242,
+        "macd_sig": -0.1751,
         "macd_dir": "BEARISH",
-        "bb_upper": 392.43,
-        "bb_lower": 390.53,
-        "bb_pct_b": 0.468,
+        "bb_upper": 392.29,
+        "bb_lower": 390.56,
+        "bb_pct_b": 0.428,
         "bb_state": "SQUEEZE",
-        "atr": 0.2396,
+        "atr": 0.2468,
         "rvol": 0.73
       },
       "obv": {
-        "obv_millions": -0.049,
-        "delta_1min": 0.001,
-        "delta_5min": -0.0,
-        "divergence": "CONFIRMED",
-        "trend": "\u25b2"
+        "obv_millions": -0.05,
+        "delta_1min": -0.001,
+        "delta_5min": -0.001,
+        "divergence": "BEARISH_DIV",
+        "trend": "\u25bc"
       },
       "candles": {
-        "single": "\ud83d\udfe2_CANDLE",
-        "multi": "THREE_GREEN",
+        "single": "\ud83d\udd34_CANDLE",
+        "multi": "N/A",
         "last3": [
-          {
-            "t": "11:59",
-            "color": "\ud83d\udfe2",
-            "o": 390.8,
-            "h": 390.85,
-            "l": 390.76,
-            "c": 390.85
-          },
           {
             "t": "12:00",
             "color": "\ud83d\udfe2",
@@ -450,6 +441,14 @@
             "h": 391.48,
             "l": 390.86,
             "c": 391.42
+          },
+          {
+            "t": "12:02",
+            "color": "\ud83d\udd34",
+            "o": 391.4,
+            "h": 391.4,
+            "l": 391.22,
+            "c": 391.3
           }
         ]
       },
@@ -526,10 +525,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 1.24,
+        "max_pain_dist": 1.27,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 8.76,
-        "put_wall_dist": 3.74,
+        "call_wall_dist": 8.73,
+        "put_wall_dist": 3.77,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 1.09,
         "bias": "LONG",
@@ -540,7 +539,7 @@
           "call_wall": 400.0,
           "put_wall": 387.5,
           "gamma_flip": 352.5,
-          "current": 391.24,
+          "current": 391.27,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -553,13 +552,13 @@
       },
       "bar_ctx": {
         "bias": "BEARISH",
-        "streak": 2,
+        "streak": 1,
         "momentum": -4,
         "vol_state": "STEADY",
-        "vol_ratio": 1.14,
+        "vol_ratio": 0.89,
         "bar_score_long": 0,
         "bar_score_short": 1,
-        "summary": "2 consecutive up bars | vol STEADY (1.1x) | momentum -4/9",
+        "summary": "1 consecutive down bars | vol STEADY (0.9x) | momentum -4/9",
         "bars_analyzed": 10
       },
       "news_ctx": {
@@ -597,33 +596,32 @@
           "ask_size": 40.0,
           "ratio": 6.0,
           "state": "BID_HEAVY",
-          "persist_samples": 1,
-          "signal": null
+          "persist_samples": 2,
+          "signal": "BID_HEAVY x2 samples"
         },
         "spread": {
-          "value": 0.06,
+          "value": 0.24,
           "state": "NORMAL"
         },
         "levels": {
           "nearest": {
-            "level": 390.0,
-            "type": "CALL_WALL",
-            "oi": 3407.0,
-            "dist": -1.24
+            "level": 392.5,
+            "type": "PUT_WALL",
+            "oi": 4827.0,
+            "dist": 1.23
           },
           "next": {
             "level": 390.0,
-            "type": "PUT_WALL",
-            "oi": 3498.0,
-            "dist": -1.24
+            "type": "CALL_WALL",
+            "oi": 3407.0,
+            "dist": -1.27
           },
           "at_wall": false,
           "signal": null
         },
         "level_tests": {
-          "$390": 4,
           "$392.5": 2,
-          "$387.5": 8
+          "$390": 4
         },
         "climax": null,
         "momentum_burst": null
@@ -632,47 +630,35 @@
         "score": 3,
         "required_score": 4,
         "long_signals": 3,
-        "short_signals": 2,
+        "short_signals": 3,
         "checks": {
           "vwap": "BUY_BIAS",
-          "rsi": "NEUTRAL_50",
+          "rsi": "NEUTRAL_47",
           "macd": "BEARISH",
-          "obv": "CONFIRMED",
+          "obv": "BEARISH_DIV",
           "options": "OPT_BIAS_LONG",
           "nq": "NQ_UNAVAILABLE",
           "sector": "QQQ_BULL",
-          "bb": "BB_MID_0.47",
+          "bb": "BB_MID_0.43",
           "bar_ctx": "BARS_BEARISH",
           "sentiment": "SENTIMENT_INFO(news +0, NEUTRAL)"
         },
-        "direction": "LONG",
+        "direction": "NEUTRAL",
         "setup": null,
         "narrative": null,
-        "pattern": "LONG|NORMAL|vwap:BUY_BIAS",
+        "pattern": "NEUTRAL|NORMAL|vwap:BUY_BIAS",
         "pattern_adj": 0,
         "regime_adj": 0,
         "eod_adj": 0,
         "watch": {
-          "dir": "LONG",
-          "state": "FAR",
+          "dir": "NEUTRAL",
+          "state": "NONE",
           "score": 3,
           "required": 4,
-          "missing": 4,
-          "for": [
-            "price $391.24 above VWAP $388.47",
-            "Near max pain $390.0 (within $5) -> pinning likely | Call Wall $400.0 ($9 above) | Within ",
-            "QQQ +0.4% rising"
-          ],
-          "against": [
-            "MACD BEARISH (hist -0.0535)",
-            "Bars: 2 consecutive up bars | vol STEADY (1.1x) | momentum -4/9"
-          ],
-          "need": [
-            "1 more long vote (3/4) -- e.g. lower band $390.62 or below, OBV 5-min turning up, MACD turning bullish",
-            "time window: midday 10:45-1PM needs RVOL 1.1+ (now 0.73)",
-            "1-min ATR $0.24 (needs $0.50)",
-            "entry: long at 30-bar low $390.71-$390.83 / lower band $390.81 or below / VWAP hold $388.47-$388.83 (now $391.24)"
-          ]
+          "missing": null,
+          "for": [],
+          "against": [],
+          "need": []
         },
         "signals_blocked": true,
         "signals_blocked_reason": "midday 10:45-1PM needs RVOL 1.1+ (now 0.73)"
@@ -726,49 +712,49 @@
         }
       ],
       "watch_only": false,
-      "updated_at": "2026-12-23 12:02:36 ET"
+      "updated_at": "2026-12-23 12:03:06 ET"
     },
     "AVGO": {
       "price": {
-        "last": 395.61,
-        "bid": 395.44,
+        "last": 395.7,
+        "bid": 395.74,
         "ask": 396.18,
-        "spread": 0.74,
-        "chg_pct": 1.71,
+        "spread": 0.44,
+        "chg_pct": 1.74,
         "prior_close": 388.94,
         "src": "Alpaca",
-        "data_ts": 1798045349.4,
+        "data_ts": 1798045368.8,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.6,
-        "volume": 7129842,
+        "bar_age_min": 1.1,
+        "volume": 7133921,
         "session_high": 397.91,
         "session_low": 384.23,
         "session_mid": 391.07
       },
       "vwap": {
         "vwap": 394.67,
-        "upper": 398.75,
-        "lower": 390.59,
-        "slope": 0.0013,
-        "vs_vwap": 0.94,
+        "upper": 398.74,
+        "lower": 390.6,
+        "slope": 0.002,
+        "vs_vwap": 1.03,
         "above_vwap": true
       },
       "indicators": {
-        "rsi": 57.4,
-        "macd_hist": 0.0379,
-        "macd_sig": 0.0705,
+        "rsi": 61.1,
+        "macd_hist": 0.0608,
+        "macd_sig": 0.0857,
         "macd_dir": "BULLISH",
-        "bb_upper": 395.64,
-        "bb_lower": 394.63,
-        "bb_pct_b": 0.891,
-        "bb_state": "SQUEEZE",
-        "atr": 0.2954,
+        "bb_upper": 395.75,
+        "bb_lower": 394.62,
+        "bb_pct_b": 1.044,
+        "bb_state": "UPPER_TOUCH",
+        "atr": 0.2961,
         "rvol": 0.38
       },
       "obv": {
-        "obv_millions": 0.03,
+        "obv_millions": 0.031,
         "delta_1min": 0.001,
-        "delta_5min": 0.001,
+        "delta_5min": 0.002,
         "divergence": "CONFIRMED",
         "trend": "\u25b2"
       },
@@ -776,14 +762,6 @@
         "single": "MARUBOZU_\ud83d\udfe2",
         "multi": "THREE_GREEN",
         "last3": [
-          {
-            "t": "11:59",
-            "color": "\ud83d\udfe2",
-            "o": 395.14,
-            "h": 395.23,
-            "l": 395.09,
-            "c": 395.17
-          },
           {
             "t": "12:00",
             "color": "\ud83d\udfe2",
@@ -799,6 +777,14 @@
             "h": 395.55,
             "l": 395.41,
             "c": 395.53
+          },
+          {
+            "t": "12:02",
+            "color": "\ud83d\udfe2",
+            "o": 395.48,
+            "h": 395.8,
+            "l": 395.48,
+            "c": 395.8
           }
         ]
       },
@@ -875,10 +861,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 10.61,
+        "max_pain_dist": 10.7,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 4.39,
-        "put_wall_dist": 40.61,
+        "call_wall_dist": 4.3,
+        "put_wall_dist": 40.7,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 1.17,
         "bias": "NEUTRAL",
@@ -889,7 +875,7 @@
           "call_wall": 400.0,
           "put_wall": 355.0,
           "gamma_flip": 382.5,
-          "current": 395.61,
+          "current": 395.7,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -901,14 +887,14 @@
         "summary": "Within $4 of Call Wall $400.0 -> heavy resistance | Put Wall $355.0 ($41 below) | Above gamma flip $382.5 -> long gamma, MM stabilizing | Call imbalance +35% -> call buying floor"
       },
       "bar_ctx": {
-        "bias": "MILD_BULL",
-        "streak": 2,
-        "momentum": 1,
-        "vol_state": "STEADY",
-        "vol_ratio": 1.08,
+        "bias": "BULLISH",
+        "streak": 3,
+        "momentum": 3,
+        "vol_state": "EXPANDING",
+        "vol_ratio": 2.34,
         "bar_score_long": 1,
         "bar_score_short": 0,
-        "summary": "2 consecutive up bars | vol STEADY (1.1x) | momentum +1/9",
+        "summary": "3 consecutive up bars | vol EXPANDING (2.3x) | momentum +3/9",
         "bars_analyzed": 10
       },
       "news_ctx": {
@@ -942,15 +928,15 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 200.0,
+          "bid_size": 80.0,
           "ask_size": 80.0,
-          "ratio": 2.5,
+          "ratio": 1.0,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
         },
         "spread": {
-          "value": 0.18,
+          "value": 0.14,
           "state": "NORMAL"
         },
         "levels": {
@@ -958,13 +944,13 @@
             "level": 395.0,
             "type": "CALL_WALL",
             "oi": 870.0,
-            "dist": -0.61
+            "dist": -0.7
           },
           "next": {
             "level": 400.0,
             "type": "CALL_WALL",
             "oi": 1841.0,
-            "dist": 4.39
+            "dist": 4.3
           },
           "at_wall": false,
           "signal": null
@@ -977,25 +963,25 @@
         "climax": null,
         "momentum_burst": {
           "dir": "UP",
-          "move": 0.39,
-          "note": "3-bar up burst +0.39 w/ rising vol"
+          "move": 0.65,
+          "note": "3-bar up burst +0.65 w/ rising vol"
         }
       },
       "algo": {
         "score": 4,
         "required_score": 4,
         "long_signals": 4,
-        "short_signals": 0,
+        "short_signals": 1,
         "checks": {
           "vwap": "BUY_BIAS",
-          "rsi": "NEUTRAL_57",
+          "rsi": "NEUTRAL_61",
           "macd": "BULLISH",
           "obv": "CONFIRMED",
           "options": "OPT_NEUTRAL",
           "nq": "NQ_UNAVAILABLE",
           "sector": "MIXED_SECTOR",
-          "bb": "BB_MID_0.89",
-          "bar_ctx": "BARS_MILD_BULL",
+          "bb": "BB_UPPER_TOUCH",
+          "bar_ctx": "BARS_BULLISH",
           "sentiment": "SENTIMENT_INFO(news -1, NEUTRAL)"
         },
         "direction": "LONG",
@@ -1058,64 +1044,56 @@
         }
       ],
       "watch_only": true,
-      "updated_at": "2026-12-23 12:02:37 ET"
+      "updated_at": "2026-12-23 12:03:06 ET"
     },
     "CBRS": {
       "price": {
-        "last": 130.09,
+        "last": 130.01,
         "bid": 112.73,
         "ask": 138.88,
         "spread": 26.15,
-        "chg_pct": 1.72,
+        "chg_pct": 1.66,
         "prior_close": 127.89,
         "src": "Alpaca",
-        "data_ts": 1798045311.6,
+        "data_ts": 1798045376.3,
         "bars_src": "Alpaca",
-        "bar_age_min": 1.6,
-        "volume": 1738913,
+        "bar_age_min": 1.1,
+        "volume": 1739339,
         "session_high": 131.56,
         "session_low": 125.01,
         "session_mid": 128.28
       },
       "vwap": {
-        "vwap": 129.49,
+        "vwap": 129.5,
         "upper": 131.97,
-        "lower": 127.01,
-        "slope": 0.0011,
-        "vs_vwap": 0.6,
+        "lower": 127.03,
+        "slope": 0.0015,
+        "vs_vwap": 0.51,
         "above_vwap": true
       },
       "indicators": {
-        "rsi": 38.7,
-        "macd_hist": -0.1038,
-        "macd_sig": -0.0773,
+        "rsi": 37.0,
+        "macd_hist": -0.0917,
+        "macd_sig": -0.1003,
         "macd_dir": "BEARISH",
-        "bb_upper": 131.51,
-        "bb_lower": 129.76,
-        "bb_pct_b": 0.191,
+        "bb_upper": 131.42,
+        "bb_lower": 129.71,
+        "bb_pct_b": 0.175,
         "bb_state": "SQUEEZE",
-        "atr": 0.1446,
+        "atr": 0.1418,
         "rvol": 0.43
       },
       "obv": {
-        "obv_millions": -0.003,
-        "delta_1min": -0.0,
+        "obv_millions": -0.004,
+        "delta_1min": -0.001,
         "delta_5min": -0.0,
         "divergence": "CONFIRMED",
-        "trend": "\u2192"
+        "trend": "\u25bc"
       },
       "candles": {
-        "single": "DOJI",
-        "multi": "ALTERNATING",
+        "single": "\ud83d\udd34_CANDLE",
+        "multi": "EVENING_STAR",
         "last3": [
-          {
-            "t": "11:57",
-            "color": "\ud83d\udfe2",
-            "o": 129.89,
-            "h": 129.89,
-            "l": 129.89,
-            "c": 129.89
-          },
           {
             "t": "12:00",
             "color": "\ud83d\udfe2",
@@ -1131,6 +1109,14 @@
             "h": 130.09,
             "l": 130.09,
             "c": 130.09
+          },
+          {
+            "t": "12:02",
+            "color": "\ud83d\udd34",
+            "o": 130.08,
+            "h": 130.1,
+            "l": 130.01,
+            "c": 130.01
           }
         ]
       },
@@ -1207,10 +1193,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": 10.09,
+        "max_pain_dist": 10.01,
         "max_pain_direction": "ABOVE",
-        "call_wall_dist": 9.91,
-        "put_wall_dist": 14.09,
+        "call_wall_dist": 9.99,
+        "put_wall_dist": 14.01,
         "gamma_regime": "LONG_GAMMA",
         "pc_ratio": 0.86,
         "bias": "NEUTRAL",
@@ -1221,7 +1207,7 @@
           "call_wall": 140.0,
           "put_wall": 116.0,
           "gamma_flip": 108.0,
-          "current": 130.09,
+          "current": 130.01,
           "position": "ABOVE_MAX_PAIN"
         },
         "notes": [
@@ -1232,14 +1218,14 @@
         "summary": "Call Wall $140.0 ($10 above) | Put Wall $116.0 ($14 below) | Above gamma flip $108.0 -> long gamma, MM stabilizing"
       },
       "bar_ctx": {
-        "bias": "MILD_BEAR",
-        "streak": 1,
+        "bias": "BEARISH",
+        "streak": 2,
         "momentum": -3,
-        "vol_state": "FADING",
-        "vol_ratio": 0.39,
+        "vol_state": "STEADY",
+        "vol_ratio": 1.06,
         "bar_score_long": 0,
         "bar_score_short": 1,
-        "summary": "1 consecutive down bars | vol FADING (0.4x) | momentum -3/9",
+        "summary": "2 consecutive down bars | vol STEADY (1.1x) | momentum -3/9",
         "bars_analyzed": 10
       },
       "news_ctx": {
@@ -1269,15 +1255,15 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 200.0,
-          "ask_size": 300.0,
-          "ratio": 0.67,
+          "bid_size": 400.0,
+          "ask_size": 200.0,
+          "ratio": 2.0,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
         },
         "spread": {
-          "value": 0.28,
+          "value": 0.18,
           "state": "NORMAL"
         },
         "levels": {
@@ -1285,16 +1271,16 @@
             "level": 130.0,
             "type": "CALL_WALL",
             "oi": 1317.0,
-            "dist": -0.09
+            "dist": -0.01
           },
           "next": {
             "level": 125.0,
             "type": "CALL_WALL",
             "oi": 1242.0,
-            "dist": -5.09
+            "dist": -5.01
           },
-          "at_wall": false,
-          "signal": null
+          "at_wall": true,
+          "signal": "AT CALL_WALL $130.0 (-0.01)"
         },
         "level_tests": {
           "$130": 8,
@@ -1310,14 +1296,14 @@
         "short_signals": 2,
         "checks": {
           "vwap": "BUY_BIAS",
-          "rsi": "NEUTRAL_39",
+          "rsi": "NEUTRAL_37",
           "macd": "BEARISH",
           "obv": "CONFIRMED",
           "options": "OPT_NEUTRAL",
           "nq": "NQ_UNAVAILABLE",
           "sector": "MIXED_SECTOR",
-          "bb": "BB_MID_0.19",
-          "bar_ctx": "BARS_MILD_BEAR",
+          "bb": "BB_MID_0.17",
+          "bar_ctx": "BARS_BEARISH",
           "sentiment": "SENTIMENT_INFO(news +0, MILD_BEAR)"
         },
         "direction": "SHORT",
@@ -1364,21 +1350,21 @@
       },
       "news": [],
       "watch_only": true,
-      "updated_at": "2026-12-23 12:02:37 ET"
+      "updated_at": "2026-12-23 12:03:06 ET"
     },
     "RGTI": {
       "price": {
-        "last": 10.71,
-        "bid": 10.7,
+        "last": 10.7,
+        "bid": 10.69,
         "ask": 10.71,
-        "spread": 0.01,
-        "chg_pct": -5.97,
+        "spread": 0.02,
+        "chg_pct": -6.06,
         "prior_close": 11.39,
         "src": "Alpaca",
-        "data_ts": 1798045330.3,
+        "data_ts": 1798045370.6,
         "bars_src": "Alpaca",
-        "bar_age_min": 3.6,
-        "volume": 6961355,
+        "bar_age_min": 1.1,
+        "volume": 6978024,
         "session_high": 11.45,
         "session_low": 10.7,
         "session_mid": 11.07
@@ -1387,41 +1373,33 @@
         "vwap": 10.98,
         "upper": 11.33,
         "lower": 10.63,
-        "slope": -0.0018,
-        "vs_vwap": -0.27,
+        "slope": -0.0007,
+        "vs_vwap": -0.28,
         "above_vwap": false
       },
       "indicators": {
-        "rsi": 28.9,
-        "macd_hist": -0.0139,
-        "macd_sig": -0.0319,
+        "rsi": 27.1,
+        "macd_hist": -0.0125,
+        "macd_sig": -0.035,
         "macd_dir": "BEARISH",
-        "bb_upper": 10.96,
-        "bb_lower": 10.68,
-        "bb_pct_b": 0.125,
+        "bb_upper": 10.95,
+        "bb_lower": 10.66,
+        "bb_pct_b": 0.138,
         "bb_state": "NORMAL",
-        "atr": 0.02,
+        "atr": 0.0204,
         "rvol": 0.7
       },
       "obv": {
-        "obv_millions": -0.009,
-        "delta_1min": 0.0,
+        "obv_millions": -0.01,
+        "delta_1min": -0.001,
         "delta_5min": -0.005,
         "divergence": "CONFIRMED",
-        "trend": "\u2192"
+        "trend": "\u25bc"
       },
       "candles": {
-        "single": "MARUBOZU_\ud83d\udfe2",
+        "single": "MARUBOZU_\ud83d\udd34",
         "multi": "ALTERNATING",
         "last3": [
-          {
-            "t": "11:56",
-            "color": "\ud83d\udfe2",
-            "o": 10.71,
-            "h": 10.72,
-            "l": 10.71,
-            "c": 10.72
-          },
           {
             "t": "11:58",
             "color": "\ud83d\udfe2",
@@ -1437,6 +1415,14 @@
             "h": 10.71,
             "l": 10.71,
             "c": 10.71
+          },
+          {
+            "t": "12:02",
+            "color": "\ud83d\udd34",
+            "o": 10.71,
+            "h": 10.71,
+            "l": 10.7,
+            "c": 10.7
           }
         ]
       },
@@ -1513,10 +1499,10 @@
       },
       "options_ctx": {
         "available": true,
-        "max_pain_dist": -0.29,
+        "max_pain_dist": -0.3,
         "max_pain_direction": "BELOW",
-        "call_wall_dist": 0.29,
-        "put_wall_dist": 0.21,
+        "call_wall_dist": 0.3,
+        "put_wall_dist": 0.2,
         "gamma_regime": "SHORT_GAMMA",
         "pc_ratio": 0.52,
         "bias": "NEUTRAL",
@@ -1527,7 +1513,7 @@
           "call_wall": 11.0,
           "put_wall": 10.5,
           "gamma_flip": 11.0,
-          "current": 10.71,
+          "current": 10.7,
           "position": "BELOW_MAX_PAIN"
         },
         "notes": [
@@ -1543,12 +1529,12 @@
       "bar_ctx": {
         "bias": "MILD_BEAR",
         "streak": 1,
-        "momentum": -4,
+        "momentum": -5,
         "vol_state": "FADING",
-        "vol_ratio": 0.34,
+        "vol_ratio": 0.16,
         "bar_score_long": 0,
         "bar_score_short": 1,
-        "summary": "1 consecutive up bars | vol FADING (0.3x) | momentum -4/9",
+        "summary": "1 consecutive down bars | vol FADING (0.2x) | momentum -5/9",
         "bars_analyzed": 10
       },
       "news_ctx": {
@@ -1578,9 +1564,9 @@
       },
       "scalp": {
         "imbalance": {
-          "bid_size": 6500.0,
-          "ask_size": 14100.0,
-          "ratio": 0.46,
+          "bid_size": 6900.0,
+          "ask_size": 11800.0,
+          "ratio": 0.58,
           "state": "BALANCED",
           "persist_samples": 0,
           "signal": null
@@ -1594,13 +1580,13 @@
             "level": 10.5,
             "type": "PUT_WALL",
             "oi": 3497.0,
-            "dist": -0.21
+            "dist": -0.2
           },
           "next": {
             "level": 11.0,
             "type": "CALL_WALL",
             "oi": 1736.0,
-            "dist": 0.29
+            "dist": 0.3
           },
           "at_wall": false,
           "signal": null
@@ -1619,13 +1605,13 @@
         "short_signals": 4,
         "checks": {
           "vwap": "SELL_BIAS",
-          "rsi": "OVERSOLD_29",
+          "rsi": "OVERSOLD_27",
           "macd": "BEARISH",
           "obv": "CONFIRMED",
           "options": "OPT_NEUTRAL",
           "nq": "NQ_UNAVAILABLE",
           "sector": "QQQ_BULL",
-          "bb": "BB_MID_0.12",
+          "bb": "BB_MID_0.14",
           "bar_ctx": "BARS_MILD_BEAR",
           "sentiment": "SENTIMENT_INFO(news +0, NEUTRAL)"
         },
@@ -1671,7 +1657,7 @@
       },
       "news": [],
       "watch_only": true,
-      "updated_at": "2026-12-23 12:02:37 ET"
+      "updated_at": "2026-12-23 12:03:06 ET"
     }
   },
   "futures": {
@@ -1681,24 +1667,24 @@
   },
   "sector": {
     "SOXX": {
-      "price": 140.36,
+      "price": 140.35,
       "chg_pct": -0.18
     },
     "SMH": {
-      "price": 442.78,
-      "chg_pct": -0.24
+      "price": 442.83,
+      "chg_pct": -0.23
     },
     "QQQ": {
-      "price": 672.16,
-      "chg_pct": 0.44
+      "price": 672.27,
+      "chg_pct": 0.46
     },
     "SPY": {
-      "price": 729.81,
+      "price": 729.78,
       "chg_pct": 0.15
     },
     "VIX": {
-      "price": 16.38,
-      "chg_pct": -5.59
+      "price": 16.36,
+      "chg_pct": -5.71
     }
   },
   "macro": {
